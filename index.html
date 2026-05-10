@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Amma ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+font-family:'Poppins',sans-serif;
+position:relative;
+perspective:1200px;
+
+/* fantasy background */
+background:
+linear-gradient(to bottom,
+#12001f 0%,
+#24003d 25%,
+#4b1670 55%,
+#7e39a3 75%,
+#ff9bd2 100%);
+}
+
+/* stars */
+body::before{
+content:"";
+position:absolute;
+inset:0;
+background:
+radial-gradient(circle at 10% 12%, #fff 1px, transparent 2px),
+radial-gradient(circle at 25% 20%, #fff 1px, transparent 2px),
+radial-gradient(circle at 40% 8%, #fff 1px, transparent 2px),
+radial-gradient(circle at 58% 16%, #fff 1px, transparent 2px),
+radial-gradient(circle at 72% 10%, #fff 1px, transparent 2px),
+radial-gradient(circle at 90% 18%, #fff 1px, transparent 2px);
+opacity:.8;
+animation:twinkle 4s infinite alternate;
+z-index:0;
+}
+
+/* mist */
+body::after{
+content:"";
+position:absolute;
+bottom:-5%;
+left:-10%;
+width:120%;
+height:40%;
+background:
+radial-gradient(circle at 20% 60%, rgba(255,255,255,.16), transparent 28%),
+radial-gradient(circle at 50% 50%, rgba(255,220,245,.16), transparent 30%),
+radial-gradient(circle at 80% 60%, rgba(255,255,255,.14), transparent 28%);
+filter:blur(18px);
+animation:fog 8s ease-in-out infinite alternate;
+z-index:0;
+}
+
+body > *{
+position:relative;
+z-index:2;
+}
+
+@keyframes twinkle{
+0%{opacity:.4;}
+100%{opacity:1;}
+}
+
+@keyframes fog{
+0%{transform:translateX(0);}
+100%{transform:translateX(35px);}
+}
+
+/* tulips */
+.tulips{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+height:170px;
+overflow:hidden;
+z-index:1;
+}
+
+.tulip{
+position:absolute;
+bottom:-8px;
+font-size:34px;
+filter:drop-shadow(0 0 10px rgba(255,170,235,.55));
+animation:sway 4s ease-in-out infinite;
+}
+
+@keyframes sway{
+0%,100%{transform:rotate(-2deg);}
+50%{transform:rotate(2deg) translateY(-4px);}
+}
+
+/* hearts */
+.hearts-bg{
+position:absolute;
+inset:0;
+overflow:hidden;
+pointer-events:none;
+z-index:1;
+}
+
+.bg-heart{
+position:absolute;
+bottom:-50px;
+font-size:28px;
+opacity:.28;
+animation:rise linear infinite;
+}
+
+.h1{left:8%;animation-duration:14s;}
+.h2{left:22%;animation-duration:18s;}
+.h3{left:38%;animation-duration:15s;}
+.h4{left:55%;animation-duration:20s;}
+.h5{left:72%;animation-duration:17s;}
+.h6{left:86%;animation-duration:16s;}
+
+@keyframes rise{
+0%{transform:translateY(0) scale(.7);opacity:0;}
+20%{opacity:.25;}
+100%{transform:translateY(-115vh) scale(1.4);opacity:0;}
+}
+
+/* title */
+.title{
+position:absolute;
+top:18px;
+font-size:48px;
+font-family:'Great Vibes',cursive;
+color:#ffd8f1;
+text-shadow:0 0 12px rgba(255,255,255,.8);
+z-index:10;
+}
+
+
+/* envelope wrapper */
+.envelope-wrapper{
+display:flex;
+flex-direction:column;
+align-items:center;
+
+/* 👇 THIS is what moves everything down */
+margin-top:90px;
+}
+
+/* main envelope */
+#envelope {
+  position: relative;
+  width: 320px;
+  height: 220px;
+
+  background: rgba(255,111,168,.88);
+
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+
+  box-shadow: 0 18px 35px rgba(0,0,0,.25);
+
+  cursor: pointer;
+
+  overflow: visible;
+  backdrop-filter: blur(10px);
+
+  transition: .6s;
+
+  perspective: 1000px;
+
+  transform-origin: right center;
+
+  /* 🎬 4s ghost throw animation */
+  animation: ghostThrow 4s ease-out forwards;
+}
+
+/* 🌫️ GHOST → SOLID THROW */
+@keyframes ghostThrow {
+  0% {
+    transform: translateX(160px) rotate(35deg);
+    opacity: 0.15; /* very transparent start */
+    filter: blur(2px);
+  }
+
+  25% {
+    opacity: 0.25;
+    filter: blur(1.5px);
+  }
+
+  50% {
+    transform: translateX(0px) rotate(-12deg);
+    opacity: 0.6;
+    filter: blur(0.8px);
+  }
+
+  75% {
+    transform: translateX(-10px) rotate(6deg);
+    opacity: 0.85;
+    filter: blur(0px);
+  }
+
+  100% {
+    transform: translateX(0px) rotate(0deg);
+    opacity: 1; /* fully solid at end */
+    filter: blur(0px);
+  }
+}
+
+/* envelope base shape */
+.front {
+  position: absolute;
+  width: 0;
+  height: 0;
+  z-index: 3;
+}
+
+/* bottom pocket */
+.pocket {
+  border-left: 160px solid rgba(255,190,225,.92);
+  border-right: 160px solid rgba(255,190,225,.92);
+  border-bottom: 110px solid rgba(255,120,185,.95);
+  border-top: 110px solid transparent;
+
+  bottom: 0;
+  position: absolute;
+}
+
+/* LETTER */
+/* =========================
+   LETTER BASE
+========================= */
+.letter {
+  position: absolute;
+
+  background: linear-gradient(145deg, #ffffff, #f7f1e6);
+
+  width: 88%;
+  height: 185px;
+
+  left: 50%;
+  top: 18px;
+
+  transform: translateX(-50%);
+
+  border-radius: 18px;
+
+  padding: 18px;
+
+  text-align: center;
+
+  z-index: 2;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 12px 25px rgba(0,0,0,.12),
+    0 0 18px rgba(255,79,139,0.10),
+    inset 0 0 12px rgba(0,0,0,0.04);
+
+  opacity: 0;
+
+  transition: transform 0.8s ease, opacity 0.6s ease;
+}
+
+/* subtle paper texture */
+.letter::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.02),
+    rgba(0,0,0,0.02) 1px,
+    transparent 1px,
+    transparent 6px
+  );
+
+  pointer-events: none;
+}
+
+/* =========================
+   OPEN STATE
+========================= */
+.open .letter {
+  transform: translateX(-50%) translateY(-140px) scale(1.05);
+  opacity: 1;
+}
+
+/* =========================
+   TEXT
+========================= */
+.letter h2{
+  font-family:'Great Vibes', cursive;
+  font-size:28px;
+  color:#ff4f8b;
+}
+
+.letter p{
+  font-family: Georgia, serif;
+  font-size:13.5px;
+  line-height:1.6;
+  color:#4a3b34;
+
+  white-space: pre-line;
+}
+/* open letter */
+.open .letter {
+  transform: translateX(-50%) translateY(-140px) scale(1.05); /* move higher + slight zoom */
+  opacity: 1;             /* fully visible */
+  transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+/* initial hidden state */
+.letter {
+  opacity: 0;             /* start hidden */
+}
+
+/* when envelope opens, fade in */
+.open .letter {
+  opacity: 1;
+}
+
+
+/* text */
+.letter h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 30px;
+  color: #ff4f8b;
+}
+
+.letter p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #444;
+}
+
+/* FLAP */
+.flap {
+  position: absolute;
+  width: 0;
+  height: 0;
+
+  top: 0;
+  left: 0;
+
+  border-left: 160px solid transparent;
+  border-right: 160px solid transparent;
+  border-top: 120px solid #ff4f8b;
+
+  transform-origin: top;
+  transform: rotateX(0deg);
+
+  transition: transform 0.8s ease;
+
+  z-index: 5;
+
+  backface-visibility: hidden;
+}
+
+/* flap open */
+.open .flap {
+  transform: rotateX(180deg);
+}
+
+/* 🎀 RIBBON SEAL */
+.seal {
+  position: absolute;
+  top: 70px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 50px;
+  height: 50px;
+
+  background: white;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 26px;
+
+  box-shadow: 0 6px 15px rgba(0,0,0,.2);
+
+  z-index: 6;
+}
+
+/* ribbon arms */
+.seal::before,
+.seal::after {
+  content: "";
+  position: absolute;
+
+  width: 70px;
+  height: 18px;
+
+  background: linear-gradient(145deg, #ff4f8b, #ff2f75);
+
+  border-radius: 4px;
+
+  top: 26px;
+
+  box-shadow: 0 6px 12px rgba(0,0,0,.2);
+
+  transition: all .8s cubic-bezier(.22,1,.36,1);
+}
+
+/* left ribbon */
+.seal::before {
+  left: -25px;
+  transform: rotate(-25deg);
+}
+
+/* right ribbon */
+.seal::after {
+  left: 25px;
+  transform: rotate(25deg);
+}
+
+/* ribbon untie */
+.open .seal::before {
+  transform: translate(-40px, 80px) rotate(-120deg);
+  opacity: 0;
+}
+
+.open .seal::after {
+  transform: translate(40px, 80px) rotate(120deg);
+  opacity: 0;
+}
+
+
+/* side cards */
+.flight,.calendar-box{
+background:rgba(255,255,255,.16);
+backdrop-filter:blur(14px);
+border:1px solid rgba(255,255,255,.18);
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+border-radius:22px;
+z-index:10;
+}
+
+/* flight */
+.flight{
+position:absolute;
+left:20px;
+top:50%;
+transform:translateY(-50%);
+width:220px;
+height:360px;
+}
+
+.line{
+position:absolute;
+left:50%;
+top:60px;
+bottom:60px;
+width:3px;
+transform:translateX(-50%);
+background:repeating-linear-gradient(
+to bottom,
+#ff4f8b,
+#ff4f8b 6px,
+transparent 6px,
+transparent 12px
+);
+}
+
+.city{
+position:absolute;
+left:50%;
+transform:translateX(-50%);
+font-size:12px;
+font-weight:600;
+color:white;
+}
+
+.top{top:15px;}
+.bottom{bottom:15px;}
+
+.plane{
+position:absolute;
+left:50%;
+top:60px;
+transform:translateX(-50%);
+font-size:22px;
+transition:.2s linear;
+}
+
+.center-info{
+position:absolute;
+left:50%;
+top:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+width:80%;
+padding:12px 10px;
+background:rgba(255,255,255,.22);
+border-radius:14px;
+}
+
+.km{
+font-size:18px;
+font-weight:700;
+color:#fff;
+margin-bottom:6px;
+}
+
+.status{
+font-size:11px;
+color:#fff;
+}
+
+/* calendar */
+.calendar-box{
+position:absolute;
+right:20px;
+top:50%;
+transform:translateY(-50%);
+width:255px;
+padding:18px;
+}
+
+.countdown{
+text-align:center;
+font-size:15px;
+font-weight:700;
+color:#fff;
+margin-bottom:10px;
+}
+
+.month{
+text-align:center;
+font-size:26px;
+font-family:'Great Vibes',cursive;
+color:#fff;
+margin-bottom:10px;
+}
+
+.days{
+display:grid;
+grid-template-columns:repeat(7,1fr);
+gap:6px;
+text-align:center;
+font-size:12px;
+}
+
+.dayname{
+font-weight:700;
+color:#fff;
+padding:4px 0;
+}
+
+.date{
+padding:8px 0;
+border-radius:12px;
+background:rgba(255,255,255,.18);
+color:#fff;
+}
+
+.today{
+background:#ff4f8b;
+font-weight:700;
+}
+
+.target{
+border:2px solid #fff;
+}
+
+/* watermark */
+.name-watermark{
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  z-index: 1;
+
+  transform: translateY(10px) translateX(30px);
+}
+
+/* main text */
+.name{
+  font-family: 'Great Vibes', cursive;
+  font-size: 210px;
+
+  color: transparent;
+  position: relative;
+
+  transform: rotate(-20deg);
+  letter-spacing: 95px;
+}
+
+/* STAR FILL for JO PP */
+.name::before{
+  content: "அலிஸ்";
+
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 200px;
+  letter-spacing: 80px;
+
+  color: rgba(255,255,255,0.08);
+
+  text-shadow:
+    0 0 10px rgba(255,105,180,0.6),
+    0 0 20px rgba(255,105,180,0.4),
+    0 0 35px rgba(255,182,255,0.3);
+
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(255,255,255,0.15) 2px,
+    rgba(255,255,255,0.15) 2px,
+    transparent 10px,
+    transparent 10px
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  animation: glowPulse 7s ease-in-out infinite;
+}
+
+
+
+/* glow animation */
+@keyframes glowPulse{
+  0%,100%{
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  50%{
+    opacity: 0.8;
+    transform: scale(1.03);
+  }
+}
+
+/* slow drifting sparkle */
+@keyframes sparkleMove{
+  0%,100%{
+    transform: translateY(0px);
+    opacity: 0.3;
+  }
+  50%{
+    transform: translateY(-10px);
+    opacity: 0.6;
+  }
+}
+
+/* tap */
+.tap-text{
+margin-top:18px;
+font-size:18px;
+font-weight:600;
+color:#fff;
+animation:pulse 1.8s infinite;
+z-index:10;
+}
+
+@keyframes pulse{
+0%,100%{transform:scale(1);}
+50%{transform:scale(1.08);}
+}
+
+/* ========================= */
+/* 🌙 MOON BACKGROUND */
+/* ========================= */
+
+.moon {
+  position: absolute;
+  top: 8%;
+  right: 10%;
+
+  width: 140px;
+  height: 140px;
+
+  background: radial-gradient(circle at 30% 30%, #fff, #ffe6f2 40%, #ffb3d1 70%, rgba(255,255,255,0.1));
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 40px rgba(255,255,255,0.6),
+    0 0 80px rgba(255,182,255,0.4);
+
+  z-index: 0;
+
+  animation: moonFloat 6s ease-in-out infinite;
+}
+
+/* moon glow movement */
+@keyframes moonFloat {
+  0%,100% {
+    transform: translateY(0px);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(-12px);
+    opacity: 1;
+  }
+}
+
+  
+/* ========================= */
+/* 🌙 MOON (LEFT SIDE) */
+/* ========================= */
+
+.moon{
+  position: absolute;
+  top: 8%;
+  left: 20%;
+
+  width: 160px;
+  height: 160px;
+
+  background: radial-gradient(circle at 30% 30%,
+    #ffffff,
+    #ffe6f2 40%,
+    #ffb3d1 70%,
+    rgba(255,255,255,0.1)
+  );
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 60px rgba(255,255,255,0.7),
+    0 0 120px rgba(255,182,255,0.45);
+
+  z-index: 0;
+
+  animation: moonEnter 6s ease-out forwards;
+}
+
+/* 🌙 moon rise */
+@keyframes moonEnter{
+  0%{
+    transform: translateY(200px) scale(0.85);
+    opacity: 0;
+  }
+  100%{
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* 🌙 gentle float (separate layer effect) */
+.moon{
+  animation: moonEnter 6s ease-out forwards, moonFloat 6s ease-in-out infinite 6s;
+}
+
+@keyframes moonFloat{
+  0%,100%{
+    transform: translateY(0);
+  }
+  50%{
+    transform: translateY(-10px);
+  }
+}
+
+/* 🌕 craters */
+.moon::before{
+  content:"";
+  position:absolute;
+
+  width:28px;
+  height:28px;
+
+  background:rgba(255,255,255,0.25);
+  border-radius:50%;
+
+  top:40px;
+  left:45px;
+
+  box-shadow:
+    25px 35px 0 rgba(255,255,255,0.18),
+    -18px 45px 0 rgba(255,255,255,0.12);
+}
+
+/* ========================= */
+/* ☁️ CLOUD FLOOR WITH PASSING + FADE */
+/* ========================= */
+
+.cloud-floor {
+  position: absolute;
+  bottom: -60px;
+  left: 0;
+  width: 100%;
+  height: 240px;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* BASE FILLER CLOUD */
+.cloud-floor::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  background: rgba(255,255,255,0.9);
+  border-radius: 100px 100px 0 0;
+  filter: blur(3px);
+}
+
+/* MAIN CLOUD SHAPE */
+.cloud.big {
+  position: absolute;
+  bottom: 0;
+  width: 380px;
+  height: 140px;
+  background: rgba(255,255,255,0.9);
+  border-radius: 200px;
+  filter: blur(1px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+
+  /* animation */
+  animation: drift 60s linear infinite, fade 60s ease-in-out infinite;
+}
+
+/* cloud bumps */
+.cloud.big::before,
+.cloud.big::after {
+  content: "";
+  position: absolute;
+  background: rgba(255,255,255,0.95);
+  border-radius: 50%;
+}
+
+.cloud.big::before {
+  width: 150px;
+  height: 150px;
+  top: -50px;
+  left: 50px;
+}
+
+.cloud.big::after {
+  width: 160px;
+  height: 160px;
+  top: -60px;
+  right: 50px;
+}
+
+/* positioning with staggered delays */
+.c1 { left: -120px; transform: scale(1.2) translateY(15px); animation-delay: 0s; }
+.c2 { left: 100px;  transform: scale(1.4) translateY(15px); animation-delay: 10s; }
+.c3 { left: 360px;  transform: scale(1.3) translateY(15px); animation-delay: 20s; }
+.c4 { left: 620px;  transform: scale(1.3) translateY(15px); animation-delay: 30s; }
+.c5 { right: -120px; transform: scale(1.2) translateY(15px); animation-delay: 40s; }
+
+/* keyframes for drifting clouds */
+@keyframes drift {
+  from { transform: translateX(-300px) translateY(15px) scale(1.2); }
+  to   { transform: translateX(1300px) translateY(15px) scale(1.2); }
+}
+
+/* fade in/out effect */
+@keyframes fade {
+  0%, 100% { opacity: 0; }
+  20%, 80% { opacity: 1; }
+}
+
+/* ========================= */
+/* 🌠 SHOOTING STAR */
+/* ========================= */
+
+.shooting-star{
+position:absolute;
+top:10%;
+right:10%;
+
+width:2px;
+height:2px;
+
+background:white;
+border-radius:50%;
+
+box-shadow:
+0 0 6px white,
+0 0 12px rgba(255,255,255,.8),
+0 0 20px rgba(255,255,255,.6);
+
+opacity:0;
+
+/* animation */
+animation:shoot 6s linear infinite;
+}
+
+/* trail */
+.shooting-star::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+
+width:120px;
+height:2px;
+
+background:linear-gradient(
+90deg,
+rgba(255,255,255,1),
+rgba(255,255,255,0)
+);
+
+transform:translateX(-100%) rotate(-25deg);
+transform-origin:left center;
+}
+
+/* animation */
+@keyframes shoot{
+
+0%{
+transform:translate(0,0) scale(1);
+opacity:0;
+}
+
+5%{
+opacity:1;
+}
+
+30%{
+transform:translate(-500px, 200px) scale(.9);
+opacity:1;
+}
+
+100%{
+transform:translate(-800px, 300px) scale(.8);
+opacity:0;
+}
+}
+
+/* =========================
+   📜 SCROLL BUTTON
+========================= */
+.scroll-btn{
+position:fixed;
+top:20px;
+right:20px;
+font-size:40px;
+cursor:pointer;
+z-index:999;
+animation:float 3s ease-in-out infinite;
+filter:drop-shadow(0 0 10px rgba(255,255,255,.5));
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+/* =========================
+   BUTTON
+========================= */
+.scroll-btn{
+position:fixed;
+right:20px;
+top:20px;
+font-size:28px;
+cursor:pointer;
+z-index:999;
+}
+
+/* =========================
+   SPOTLIGHT
+========================= */
+.spotlight{
+position:fixed;
+width:220px;
+height:220px;
+pointer-events:none;
+background:radial-gradient(circle,
+rgba(255,255,200,0.35),
+transparent 70%);
+filter:blur(2px);
+z-index:997;
+transition:top 0.08s linear, left 0.08s linear;
+display:none;
+}
+
+/* =========================
+   PARCHMENT PANEL
+========================= */
+.scroll-paper{
+position:fixed;
+top:80px;
+right:20px;
+
+width:300px;
+max-height:420px;
+
+overflow:hidden;
+
+transform-origin:top;
+transform:scaleY(0);
+
+opacity:0;
+
+background:
+linear-gradient(rgba(255,255,255,0.85),rgba(245,240,225,0.95)),
+url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+
+border-radius:12px;
+box-shadow:
+0 20px 50px rgba(0,0,0,0.35),
+inset 0 0 25px rgba(0,0,0,0.1);
+
+transition:transform 0.9s cubic-bezier(.2,.9,.2,1), opacity 0.6s;
+
+z-index:998;
+}
+
+/* OPEN STATE */
+.scroll-paper.open{
+transform:scaleY(1);
+opacity:1;
+}
+
+
+/* =========================
+   FLOATING LETTER TRIGGER
+========================= */
+.letter-trigger{
+position:fixed;
+top:30px;
+right:25px;
+
+width:70px;
+height:50px;
+
+background:linear-gradient(145deg,#fff7e6,#f2e6c9);
+border-radius:8px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+
+cursor:pointer;
+display:flex;
+justify-content:center;
+align-items:center;
+
+animation:floaty 3s ease-in-out infinite;
+transition:0.3s;
+z-index:999;
+}
+
+.letter-trigger::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:50%;
+background:linear-gradient(145deg,#fff,#e8d9b5);
+clip-path:polygon(0 0,100% 0,50% 100%);
+}
+
+.wax-seal{
+font-size:20px;
+z-index:2;
+animation:pulse 1.8s infinite;
+}
+
+.letter-trigger:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px rgba(255,100,150,0.6);
+}
+
+@keyframes floaty{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(10px);}
+}
+
+@keyframes pulse{
+0%,100%{transform:scale(1);}
+50%{transform:scale(1.2);}
+}
+
+/* =========================
+   SPOTLIGHT
+========================= */
+.spotlight{
+position:fixed;
+width:220px;
+height:220px;
+pointer-events:none;
+background:radial-gradient(circle,
+rgba(255,255,200,0.35),
+transparent 70%);
+filter:blur(2px);
+z-index:997;
+display:none;
+}
+
+/* =========================
+   PARCHMENT
+========================= */
+.scroll-paper{
+position:fixed;
+top:80px;
+right:20px;
+
+width:320px;
+max-height:420px;
+
+overflow:hidden;
+
+transform-origin:top;
+transform:scaleY(0);
+opacity:0;
+
+background:
+linear-gradient(rgba(255,255,255,0.85),rgba(245,240,225,0.95)),
+url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+
+border-radius:12px;
+
+box-shadow:
+0 20px 50px rgba(0,0,0,0.4),
+inset 0 0 25px rgba(0,0,0,0.1);
+
+transition:0.9s cubic-bezier(.2,.9,.2,1);
+z-index:998;
+}
+
+.scroll-paper.open{
+transform:scaleY(1);
+opacity:1;
+}
+
+/* =========================
+   CONTENT
+========================= */
+.scroll-content{
+padding:20px;
+font-family:'Georgia',serif;
+color:#3b2f2f;
+
+max-height:420px;
+overflow-y:auto;
+}
+
+.scroll-content h2{
+font-family:'Great Vibes',cursive;
+font-size:32px;
+color:#b85c38;
+}
+
+.scroll-content button{
+margin-top:15px;
+padding:8px 14px;
+border:none;
+border-radius:8px;
+background:#b85c38;
+color:white;
+cursor:pointer;
+}
+
+/* hide scrollbar */
+.scroll-content::-webkit-scrollbar{
+display:none;
+}
+
+#particles{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:999;
+}
+
+
+
+/* =========================
+   SUBTLE WRITE EFFECT
+========================= */
+.ink-soft {
+  opacity: 0;
+  transform: translateY(8px);
+  animation: fadeWrite 2s ease forwards;
+  animation-delay: 0.6s;
+}
+
+/* animation */
+@keyframes fadeWrite {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<!-- 💌 TRIGGER -->
+<div class="letter-trigger" id="scrollBtn">
+  <div class="wax-seal">💗</div>
+</div>
+
+<!-- 🔦 SPOTLIGHT -->
+<div class="spotlight" id="spotlight"></div>
+
+<!-- 📜 PARCHMENT -->
+<div class="scroll-paper" id="scrollPaper">
+  <div class="scroll-content" id="scrollContent">
+
+   <h2>அம்மா அலிஸ்,</h2>
+<p>
+  <span class="ink-soft">
+
+அம்மா,
+
+இன்று நான் யாராக இருந்தாலும், எதுவாக இருந்தாலும்—அதற்கு முழு காரணம் நீங்கள்தான்.
+
+என்னக்காக நீங்க செய்த தியாகங்கள்,  
+தூங்காமல் கழித்த இரவுகள்,  
+உங்கள் உழைப்பு, உங்கள் பொறுமை, உங்கள் அன்பு—
+
+இவையெல்லாம் நான் ஒருநாளும் முழுசா வார்த்தைகளால் சொல்ல முடியாது.
+
+என் வாழ்க்கையில் நான் விழுந்த ஒவ்வொரு நேரத்திலும்,  
+நீங்கள்தான் என்னை மீண்டும் எழுப்பியவர்கள்.
+
+நான் பல விஷயங்களை வெளிப்படையாக சொல்லாதவன் தான்…  
+ஆனா உண்மையிலேயே, நான் உங்களை ரொம்பவே மதிக்கிறேன், ரொம்பவே நன்றியுடன் இருக்கிறேன்.
+
+உங்கள் அன்பு தான் என் பலம்.  
+உங்கள் care தான் என் பாதுகாப்பு.  
+உங்கள் sacrifices தான் என் வாழ்க்கையின் அடித்தளம்.
+
+எல்லாத்துக்கும் நன்றி அம்மா
+
+Happy Mother’s Day
+
+நான் உங்களை எப்போதும் ரொம்ப காதலிக்கிறேன்.
+
+</span>
+</p>
+
+    <h2>அன்புடன்,</h2>
+<h2>உங்க மகன் ஜோஷுவா</h2>
+
+
+    <button id="closeScroll">Close</button>
+
+  </div>
+</div>
+
+
+<div class="shooting-star" style="animation-delay:0s;"></div>
+<div class="shooting-star" style="animation-delay:2s;"></div>
+<div class="shooting-star" style="animation-delay:5s;"></div>
+
+<!-- ☁️ BIG CLOUD FLOOR -->
+<div class="cloud-floor">
+  <div class="cloud big c1"></div>
+  <div class="cloud big c2"></div>
+  <div class="cloud big c3"></div>
+  <div class="cloud big c4"></div>
+  <div class="cloud big c5"></div>
+</div>
+
+<div class="moon"></div>
+
+<div class="tulips" id="tulips"></div>
+
+<!-- FLIGHT CARD -->
+<div class="flight">
+<div class="city top">👩 Amma</div>
+<div class="city bottom"></div>
+<div class="line"></div>
+<div class="plane" id="plane">❤️</div>
+
+<div class="center-info">
+<div class="km" id="km">Forever Love</div>
+<div class="status" id="status">Happy Mother's Day ❤️</div>
+</div>
+</div>
+
+<!-- 🖼️ MOM IMAGES -->
+<div class="calendar-box" style="display:flex; flex-direction:column; gap:18px; align-items:center; justify-content:center; padding:18px;">
+
+  <!-- Your uploaded mom photo -->
+  <img src="mom1.png" 
+       style="width:215px; height:215px; object-fit:cover; border-radius:20px; box-shadow:0 14px 32px rgba(0,0,0,0.35);">
+
+  <!-- second image (optional) -->
+  <img src="mom2.png" 
+       style="width:215px; height:215px; object-fit:cover; border-radius:20px; box-shadow:0 14px 32px rgba(0,0,0,0.35);">
+
+</div>
+
+
+
+
+<!-- HEARTS -->
+<div class="hearts-bg">
+<div class="bg-heart h1">❤️</div>
+<div class="bg-heart h2">💖</div>
+<div class="bg-heart h3">💕</div>
+<div class="bg-heart h4">❤️</div>
+<div class="bg-heart h5">💖</div>
+<div class="bg-heart h6">💕</div>
+</div>
+
+<!-- TITLE -->
+<div class="title">Happy Mother's Day Alice ❤️</div>
+
+<div class="name-watermark">
+  <div class="name">
+    ALICE
+  </div>
+</div>
+
+<!-- ENVELOPE -->
+<div class="envelope-wrapper">
+
+  <div id="envelope">
+
+    <div class="letter">
+      <h2 id="title"></h2>
+      <p id="text"></p>
+    </div>
+
+    <div class="front flap"></div>
+    <div class="front pocket"></div>
+    <div class="seal"></div>
+
+  </div>
+
+  <div class="tap-text">Tap Envelope To Open 💌</div>
+
+</div>
+
+<script>
+/* envelope */
+const envelope = document.getElementById("envelope");
+const title = document.getElementById("title");
+const text = document.getElementById("text");
+
+const messageTitle = "என் அம்மா";
+
+const message = `என்னக்காக நீங்க செய்த எல்லா தியாகங்களுக்கும் நன்றி அம்மா.
+நான் இன்று இவ்வளவு strong ஆக இருக்க காரணம் நீங்க தான்.
+Happy Mother's Day Amma.`;
+
+let opened = false;
+
+envelope.onclick = () => {
+
+  envelope.classList.toggle("open");
+
+  if (!opened) {
+    opened = true;
+
+    /* 💥 particle burst at seal */
+    const seal = document.querySelector(".seal");
+    const rect = seal.getBoundingClientRect();
+
+    burst(
+      rect.left + rect.width / 2,
+      rect.top + rect.height / 2
+    );
+
+    typeWriter();
+  }
+};
+
+function typeWriter() {
+  let i = 0;
+  let j = 0;
+
+  title.innerHTML = "";
+  text.innerHTML = "";
+
+  let t1 = setInterval(() => {
+    title.innerHTML += messageTitle[i];
+    i++;
+
+    if (i >= messageTitle.length) {
+      clearInterval(t1);
+
+      let t2 = setInterval(() => {
+        text.innerHTML += message[j];
+        j++;
+
+        if (j >= message.length) {
+          clearInterval(t2);
+        }
+      }, 30);
+    }
+
+  }, 60);
+}
+
+/* tulips */
+const tulips=document.getElementById("tulips");
+for(let i=0;i<40;i++){
+let t=document.createElement("div");
+t.className="tulip";
+t.innerHTML=Math.random()>.5?"🌷":"🌷";
+t.style.left=Math.random()*100+"%";
+t.style.fontSize=(24+Math.random()*18)+"px";
+t.style.animationDelay=Math.random()*4+"s";
+tulips.appendChild(t);
+}
+
+let total = new Date().getFullYear() - 2004;
+let current = 0; // start from 0
+
+const plane = document.getElementById("plane");
+const km = document.getElementById("km");
+const status = document.getElementById("status");
+
+let frameCount = 0;
+
+function fly() {
+  let progress = current / total; // 0 → 1
+  plane.style.top = (60 + progress * 240) + "px";
+
+  if (current < total) {
+    frameCount++;
+
+    // update slowly
+    if (frameCount % 50 === 0) {
+      current++; // increase instead of decrease
+      km.innerText = current + " Years";
+      status.innerText = "ஆண்டுகள் அம்மாவாக இருந்து, அன்பை தொடர்ந்து வழங்கி வருகிறாள்…";
+    }
+
+    requestAnimationFrame(fly);
+  } else {
+    // final state
+    km.innerText = total + " Years";
+    status.innerText = "I love you Amma ❤️";
+    plane.innerText = "";
+  }
+}
+
+fly();
+
+
+
+
+const scrollBtn = document.getElementById("scrollBtn");
+const scrollPaper = document.getElementById("scrollPaper");
+const closeScroll = document.getElementById("closeScroll");
+const scrollContent = document.getElementById("scrollContent");
+const spotlight = document.getElementById("spotlight");
+
+/* OPEN parchment */
+scrollBtn.onclick = () => {
+scrollPaper.classList.add("open");
+spotlight.style.display = "block";
+};
+
+/* CLOSE parchment */
+closeScroll.onclick = () => {
+scrollPaper.classList.remove("open");
+spotlight.style.display = "none";
+};
+
+/* 🔦 spotlight follows scroll */
+scrollContent.addEventListener("scroll", (e) => {
+const rect = scrollPaper.getBoundingClientRect();
+
+spotlight.style.left = rect.left + 50 + "px";
+spotlight.style.top = rect.top + 80 + "px";
+});
+
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particles = [];
+
+function burst(x, y){
+for(let i = 0; i < 70; i++){
+
+const angle = Math.random() * Math.PI * 2;
+const speed = Math.random() * 8 + 2;
+
+particles.push({
+x,
+y,
+vx: Math.cos(angle) * speed,
+vy: Math.sin(angle) * speed,
+life: 120,
+color: "255, 80, 200" // 💜 purple burst
+});
+}
+}
+
+function animate(){
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+for(let i = 0; i < particles.length; i++){
+let p = particles[i];
+
+p.x += p.vx;
+p.y += p.vy;
+p.life--;
+
+ctx.fillStyle = `rgba(${p.color},${p.life/120})`;
+
+ctx.beginPath();
+ctx.arc(p.x, p.y, 3, 0, Math.PI * 2);
+ctx.fill();
+
+if(p.life <= 0){
+particles.splice(i,1);
+i--;
+}
+}
+
+requestAnimationFrame(animate);
+}
+animate();
+
+</script>
+
+</body>
+</html>
